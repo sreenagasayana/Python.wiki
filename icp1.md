@@ -42,13 +42,34 @@ New: print("The answer is", 2*2)
 
 Installed python version 3:
 
-**Requirement 2**
+Version Check:
+
+![](https://github.com/sreenagasayana/python/blob/master/ICP1/Documentation/Screen%20Shot%202018-06-05%20at%207.53.09%20PM.png)
+
+**Requirement 2**   
+
 a.worked and executed  a python program to take the user first name and last name and then print it in reverse order
+
+Screenshots:
+
+![](https://github.com/sreenagasayana/python/blob/master/ICP1/Documentation/Screen%20Shot%202018-06-05%20at%2011.52.25%20AM.png)
+
+![](https://github.com/sreenagasayana/python/blob/master/ICP1/Documentation/Screen%20Shot%202018-06-05%20at%2012.36.33%20PM.png)
 
 b.To take two numbers from user and find their quotient and remainder.
 
-**Requirement 3**
+Screenshots:
+
+![](https://github.com/sreenagasayana/python/blob/master/ICP1/Documentation/Screen%20Shot%202018-06-05%20at%2011.48.42%20AM.png)
+
+![](https://github.com/sreenagasayana/python/blob/master/ICP1/Documentation/Screen%20Shot%202018-06-05%20at%2012.36.18%20PM.png)
+
+**Requirement 3**     
 To write a python program toThis is a number guess exercise. First pick a random digit via program i.e. 0,1,2,3,4,5,6,7,8,9. Ask the user to guess the digit randomly picked by your program. Then print whether the number guess by the user is exactly matched or below the random number or above the random number. Also, your program should explain the rules of this number guess game to the user.
+
+Screenshot:
+
+![](https://github.com/sreenagasayana/python/blob/master/ICP1/Documentation/Screen%20Shot%202018-06-05%20at%2012.35.46%20PM.png)
 
 * Code is available in source folder
 * Screenshots are available in documentation folder
