@@ -34,6 +34,7 @@ To create a class Employee and then do the following:
 
 
 Screenshot:
+![](https://github.com/sreenagasayana/python/blob/master/ICP4/Documentation/Screen%20Shot%202018-06-14%20at%2010.39.47%20AM.png)
 
 
 **Requirement 2**   
@@ -41,6 +42,7 @@ To create a 10x10 array with random values and find the minimum and maximum valu
 
 Screenshot:
 
+![](https://github.com/sreenagasayana/python/blob/master/ICP4/Documentation/Screen%20Shot%202018-06-14%20at%2011.00.16%20AM.png)
 
 ## Note:
 * Code is available in source folder
