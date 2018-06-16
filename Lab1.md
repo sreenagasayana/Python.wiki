@@ -2,7 +2,7 @@
 
 `Name: Sree Naga Sayana`
 
-`Class ID : 31`
+`Class ID : 29`
 
 `TeaMail ID: ssmbg@mail.umkc.edu`
 
@@ -13,7 +13,7 @@
 
 ` Name: Hari Manasa Ganganagunta`
 
-`Class ID : 7`
+`Class ID : 6`
 
 `TeaMail ID: hgq2v@mail.umkc.edu`
 
